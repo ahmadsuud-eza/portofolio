@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmad Suud Huzaemi | System & Business Analyst</title>
+<meta name="description" content="Portofolio Ahmad Suud Huzaemi, mahasiswa Sistem Informasi UNIKOM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- CSS (tampilan/desain) ada di file css/style.css -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- =================== NAVBAR ===================
+     Setiap link href="#id" akan scroll halus ke section ber-id sama. -->
+<nav>
+  <a class="logo" href="#home">ASH</a>
+  <ul class="menu" id="menu">
+    <li><a href="#home" data-id="Beranda" data-en="Home">Beranda</a></li>
+    <li><a href="#about" data-id="Tentang" data-en="About">Tentang</a></li>
+    <li><a href="#skills" data-id="Keahlian" data-en="Skills">Keahlian</a></li>
+    <li><a href="#projects" data-id="Proyek" data-en="Projects">Proyek</a></li>
+    <li><a href="#certs" data-id="Sertifikat" data-en="Certificates">Sertifikat</a></li>
+    <li><a href="#resume" data-id="CV" data-en="Resume">CV</a></li>
+    <li><a href="#contact" data-id="Kontak" data-en="Contact">Kontak</a></li>
+  </ul>
+  <div class="tools">
+    <button id="langBtn" aria-label="Ganti bahasa / Switch language">EN</button> <!-- tombol ganti bahasa -->
+    <button id="burger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- =================== 1. HOME / HERO ===================
+     Foto profil = assets/eza.jpg. Mau ganti? Timpa file itu (nama sama) atau ubah src di bawah.
+     Posisi crop wajah diatur di css/style.css (.photo img, object-position). -->
+<section id="home">
+  <div class="hero">
+    <div class="photo"><img src="assets/foto web.jpeg" alt="Foto Ahmad Suud Huzaemi"></div>
+    <div class="frame">
+      <small data-id="Analis Sistem · Analis Bisnis" data-en="System Analyst · Business Analyst">Analis Sistem · Analis Bisnis</small>
+      <h1>Ahmad Suud Huzaemi <span data-id="Mahasiswa Sistem Informasi" data-en="Information Systems Student">Mahasiswa Sistem Informasi</span></h1>
+      <p data-id="Saya menerjemahkan masalah bisnis menjadi solusi teknologi lewat analisis proses, pemodelan sistem, dan pengembangan web."
+         data-en="I turn business problems into technology solutions through process analysis, system modeling, and web development.">Saya menerjemahkan masalah bisnis menjadi solusi teknologi lewat analisis proses, pemodelan sistem, dan pengembangan web.</p>
+      <div class="cta">
+        <a class="btn btn-fill" href="#projects" data-id="Lihat Proyek" data-en="View Projects">Lihat Proyek</a>
+        <a class="btn btn-line" href="CV_Ahmad_Suud_Huzaemi.pdf" download data-id="Unduh CV" data-en="Download CV">Unduh CV</a>
+      </div>
+    </div>
+  </div>
+  <a class="arrow" href="#about" aria-label="Scroll">↓</a>
+</section>
+
+<!-- =================== 2. ABOUT ===================
+     Angka di .stat boleh diganti sesuai perkembangan kamu. -->
+<section id="about"><div class="wrap">
+  <h2 data-id="Tentang Saya" data-en="About Me">Tentang Saya</h2>
+  <div class="about-grid">
+    <div>
+      <p data-id="Saya mahasiswa Sistem Informasi di Universitas Komputer Indonesia yang tertarik pada System Analysis dan Business Analysis. Lewat proyek akademik, saya terbiasa menganalisis proses bisnis, merancang sistem informasi, membuat website sederhana, dan mengelola database."
+         data-en="I'm an Information Systems student at Universitas Komputer Indonesia with a strong interest in System Analysis and Business Analysis. Through academic projects, I analyze business processes, design information systems, build simple websites, and manage databases.">Saya mahasiswa Sistem Informasi di Universitas Komputer Indonesia yang tertarik pada System Analysis dan Business Analysis. Lewat proyek akademik, saya terbiasa menganalisis proses bisnis, merancang sistem informasi, membuat website sederhana, dan mengelola database.</p>
+      <br>
+      <p data-id="Tujuan saya: mengidentifikasi permasalahan bisnis dan mengubahnya menjadi solusi berbasis teknologi informasi yang praktis."
+         data-en="My goal: to identify business problems and turn them into practical, technology-based solutions.">Tujuan saya: mengidentifikasi permasalahan bisnis dan mengubahnya menjadi solusi berbasis teknologi informasi yang praktis.</p>
+      <div class="stats">
+        <div class="stat"><b>250+</b><span data-id="siswa dikoordinasi" data-en="students coordinated">siswa dikoordinasi</span></div>
+        <div class="stat"><b>6</b><span data-id="proyek" data-en="projects">proyek</span></div>
+        <div class="stat"><b>3</b><span data-id="organisasi & riset" data-en="leadership & research roles">organisasi & riset</span></div>
+      </div>
+      <div class="chips">
+        <span class="chip" data-id="Berpikir analitis" data-en="Analytical thinking">Berpikir analitis</span>
+        <span class="chip" data-id="Pemecahan masalah" data-en="Problem-solving">Pemecahan masalah</span>
+        <span class="chip" data-id="Komunikasi" data-en="Communication">Komunikasi</span>
+        <span class="chip" data-id="Kerja sama tim" data-en="Teamwork">Kerja sama tim</span>
+        <span class="chip" data-id="Kepemimpinan" data-en="Leadership">Kepemimpinan</span>
+        <span class="chip" data-id="Manajemen waktu" data-en="Time management">Manajemen waktu</span>
+      </div>
+    </div>
+    <!-- Timeline pendidikan: salin satu <div> untuk menambah baris -->
+    <div class="tl">
+      <div><b>Universitas Komputer Indonesia</b><br><span data-id="Sistem Informasi" data-en="Information Systems">Sistem Informasi</span><br><small data-id="Juli 2024 – Sekarang" data-en="Jul 2024 – Present">Juli 2024 – Sekarang</small></div>
+      <div><b>MAN 2 Tangerang</b><br><span data-id="Ilmu Pengetahuan Sosial (IPS)" data-en="Social Sciences (IPS)">Ilmu Pengetahuan Sosial (IPS)</span><br><small data-id="Juli 2021 – Mei 2024" data-en="Jul 2021 – May 2024">Juli 2021 – Mei 2024</small></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- =================== 3. SKILLS ===================
+     Tambah skill: salin satu <span class="badge">. Tambah kategori: salin satu <div class="card">. -->
+<section id="skills"><div class="wrap">
+  <h2 data-id="Keahlian & Tools" data-en="Skills & Tools">Keahlian & Tools</h2>
+  <p class="sub" data-id="Semua berasal dari proyek dan pengalaman nyata saya." data-en="Everything here comes from real projects and experience.">Semua berasal dari proyek dan pengalaman nyata saya.</p>
+  <div class="skill-grid">
+    <div class="card"><h3 data-id="Analisis & Pemodelan" data-en="Analysis & Modeling">Analisis & Pemodelan</h3>
+      <span class="badge">System Analysis</span><span class="badge">Business Process Analysis</span><span class="badge">BPMN 2.0</span><span class="badge">Use Case Diagram</span><span class="badge">Activity Diagram</span><span class="badge">ERD</span></div>
+    <div class="card"><h3>Web & Database</h3>
+      <span class="badge">PHP</span><span class="badge">MySQL</span><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span><span class="badge">XAMPP</span><span class="badge">phpMyAdmin</span></div>
+    <div class="card"><h3 data-id="Aplikasi" data-en="Applications">Aplikasi</h3>
+      <span class="badge">Microsoft Excel</span><span class="badge">Microsoft Word</span><span class="badge">Microsoft PowerPoint</span></div>
+  </div>
+</div></section>
+
+<!-- =================== 4. PROJECTS ===================
+     Atribut penting di tiap kartu:
+       data-cat   = kategori untuk filter (analysis / web / db)
+     Hanya proyek WEBSITE yang punya tombol "Lihat Proyek" (ganti href dengan link kamu).
+     Proyek lain tanpa tombol. Klik gambar di kartu = diperbesar (lightbox). -->
+<section id="projects"><div class="wrap">
+  <h2 data-id="Proyek" data-en="Projects">Proyek</h2>
+  <p class="sub" data-id="Proyek terbaik saya, dengan fokus pada analisis dan perancangan sistem. Klik gambar untuk memperbesar." data-en="My best work, focused on analysis and system design. Click an image to enlarge.">Proyek terbaik saya, dengan fokus pada analisis dan perancangan sistem. Klik gambar untuk memperbesar.</p>
+  <!-- Tombol filter: data-f harus sama dengan data-cat di kartu (analysis / web / db) -->
+  <div class="filters" id="filters">
+    <button class="on" data-f="all" data-id="Semua" data-en="All">Semua</button>
+    <button data-f="analysis" data-id="Analisis" data-en="Analysis">Analisis</button>
+    <button data-f="web">Web</button>
+    <button data-f="db">Database</button>
+  </div>
+  <!-- Struktur 1 kartu: .thumb = kotak gambar (gambar dipotong rapi, klik untuk memperbesar)
+       | .tag = label teknologi | h3 = judul | p = deskripsi | <a class="btn"> = tombol (hanya proyek website) -->
+  <div class="proj-grid">
+    <!-- Proyek 1 (website, ada tombol). TOMBOL: link Netlify, ganti href kalau alamatnya berubah -->
+    <article class="proj" data-cat="web">
+      <div class="thumb"><img src="assets/penjualan.jpg" alt="Website penjualan ZADVENTURE"></div>
+      <div class="body"><span class="tag">HTML · CSS · JavaScript</span>
+        <h3 data-id="Website Penjualan Sederhana" data-en="Simple Sales Website">Website Penjualan Sederhana</h3>
+        <p data-id="Pemilihan produk, keranjang belanja, total harga, deskripsi produk, dan struk transaksi yang bisa dicetak." data-en="Product selection, shopping cart, totals, product descriptions, and a printable transaction receipt.">Pemilihan produk, keranjang belanja, total harga, deskripsi produk, dan struk transaksi yang bisa dicetak.</p>
+        <div><a class="btn btn-fill btn-sm" href="https://zadventure-websotre.netlify.app" target="_blank" rel="noopener" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek</a></div></div>
+    </article>
+
+    <!-- Proyek 2 (website, ada tombol). TOMBOL: ganti href="assets/lamaran.png" dengan link repo/demo kamu (PHP tidak bisa jalan di GitHub/Netlify) -->
+    <article class="proj" data-cat="web">
+      <div class="thumb"><img src="assets/lamaran.png" alt="Halaman registrasi Sistem Rekrutmen"></div>
+      <div class="body"><span class="tag">PHP · MySQL</span>
+        <h3 data-id="Website Sistem Lamaran Pekerjaan" data-en="Job Application Website">Website Sistem Lamaran Pekerjaan</h3>
+        <p data-id="CRUD, login admin & pengguna, unggah CV, informasi kualifikasi lowongan, dan status lamaran." data-en="CRUD, admin & user login, CV upload, job qualification info, and application status.">CRUD, login admin & pengguna, unggah CV, informasi kualifikasi lowongan, dan status lamaran.</p>
+        <div><a class="btn btn-fill btn-sm" href="assets/lamaran.png" target="_blank" rel="noopener" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek</a></div></div>
+    </article>
+
+    <!-- Proyek 3 (tanpa tombol). Gambar: assets/bpmn.jpg. Teks: ubah data-id (Indonesia) & data-en (Inggris) -->
+    <article class="proj" data-cat="analysis">
+      <div class="thumb"><img src="assets/bpmn.jpg" alt="Diagram BPMN proyek ALOA"></div>
+      <div class="body"><span class="tag">BPMN 2.0 · <span data-id="Proyek Akademik" data-en="Academic Project">Proyek Akademik</span></span>
+        <h3 data-id="Analisis Proses Bisnis Depot Air Minum ALOA" data-en="ALOA Drinking Water Depot Process Analysis">Analisis Proses Bisnis Depot Air Minum ALOA</h3>
+        <p data-id="Menganalisis proses operasional lewat wawancara, observasi, dan dokumentasi, lalu memodelkannya dengan BPMN 2.0: pemesanan dan distribusi galon, filtrasi air baku, dan penanganan komplain. Hasilnya rekomendasi otomatisasi pencatatan transaksi, penjadwalan kurir, dan pengingat pemeliharaan mesin." data-en="Analyzed operations through interviews, observation, and documentation, then modeled them in BPMN 2.0: gallon ordering and distribution, raw water filtration, and complaint handling. Result: automation recommendations for transaction recording, courier scheduling, and machine maintenance reminders.">Menganalisis proses operasional lewat wawancara, observasi, dan dokumentasi, lalu memodelkannya dengan BPMN 2.0: pemesanan dan distribusi galon, filtrasi air baku, dan penanganan komplain. Hasilnya rekomendasi otomatisasi pencatatan transaksi, penjadwalan kurir, dan pengingat pemeliharaan mesin.</p></div>
+    </article>
+
+    <!-- Proyek 4 (tanpa tombol). Gambar: assets/koperasi.jpg -->
+    <article class="proj" data-cat="analysis">
+      <div class="thumb"><img src="assets/koperasi.jpg" alt="Flowmap proyek Koperasi Digital"></div>
+      <div class="body"><span class="tag">System Analysis · <span data-id="Proyek Akademik" data-en="Academic Project">Proyek Akademik</span></span>
+        <h3 data-id="Sistem Informasi Koperasi Digital" data-en="Digital Cooperative Information System">Sistem Informasi Koperasi Digital</h3>
+        <p data-id="Menganalisis proses koperasi yang masih manual dan mengidentifikasi kebutuhan sistem untuk digitalisasi, lalu menyusun dokumentasi pemodelan sistem: Use Case Diagram, Activity Diagram, dan ERD." data-en="Analyzed manual cooperative processes, identified system requirements for digitalization, and prepared system modeling documentation: Use Case Diagram, Activity Diagram, and ERD.">Menganalisis proses koperasi yang masih manual dan mengidentifikasi kebutuhan sistem untuk digitalisasi, lalu menyusun dokumentasi pemodelan sistem: Use Case Diagram, Activity Diagram, dan ERD.</p></div>
+    </article>
+
+    <!-- Proyek 5 (tanpa tombol). Tag teknologi di atas ("Web Development"): ganti dengan teknologi yang kamu pakai (mis. PHP · MySQL) -->
+    <article class="proj" data-cat="web">
+      <div class="thumb"><img src="assets/cafe.jpg" alt="Dashboard website cafe"></div>
+      <div class="body"><span class="tag">Web Development</span>
+        <h3 data-id="Website Cafe Sederhana" data-en="Simple Cafe Website">Website Cafe Sederhana</h3>
+        <p data-id="Website cafe dengan dashboard ringkasan pendapatan, transaksi terbaru, dan menu terlaris, serta halaman kasir, riwayat, dan kelola menu." data-en="Cafe website with a dashboard of revenue, recent transactions, and best-selling menu, plus cashier, history, and menu management pages.">Website cafe dengan dashboard ringkasan pendapatan, transaksi terbaru, dan menu terlaris, serta halaman kasir, riwayat, dan kelola menu.</p></div>
+    </article>
+
+    <!-- Proyek 6 (tanpa tombol). Gambar: assets/erd.jpg -->
+    <article class="proj" data-cat="db">
+      <div class="thumb"><img src="assets/erd.jpg" alt="ERD dan tabel relasi database"></div>
+      <div class="body"><span class="tag">SQL · phpMyAdmin</span>
+        <h3 data-id="Database Penggajian & Toko Pakaian" data-en="Payroll & Clothing Store Database">Database Penggajian & Toko Pakaian</h3>
+        <p data-id="ERD, struktur tabel relasional, relasi antarentitas, dan query SQL yang diuji di phpMyAdmin dan XAMPP." data-en="ERDs, relational table structures, entity relationships, and SQL queries tested in phpMyAdmin and XAMPP.">ERD, struktur tabel relasional, relasi antarentitas, dan query SQL yang diuji di phpMyAdmin dan XAMPP.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- =================== SERTIFIKAT ===================
+     Salin satu <article class="cert"> untuk menambah sertifikat.
+     Gambar sertifikat ada di assets/ (sertif-wordpress.png, sertif-msoffice.png).
+     Mau ganti: timpa file dengan nama sama, atau ubah src di <img>. Klik gambar = diperbesar.
+     Tahun/penyelenggara boleh ditambah di <p>. -->
+<section id="certs"><div class="wrap">
+  <h2 data-id="Sertifikat" data-en="Certificates">Sertifikat</h2>
+  <p class="sub" data-id="Pelatihan dan kompetensi yang sudah saya selesaikan." data-en="Training and competencies I have completed.">Pelatihan dan kompetensi yang sudah saya selesaikan.</p>
+  <div class="cert-grid">
+    <article class="cert">
+      <div class="thumb fit"><img src="assets/sertif-wordpress.png" alt="Sertifikat"></div>
+      <div class="body"><span class="tag">Workshop</span>
+        <h3>Workshop WordPress x AI</h3>
+        <p>Dunia Coding</p></div>
+    </article>
+    <article class="cert">
+      <div class="thumb fit"><img src="assets/sertif-msoffice.png" alt="Sertifikat"></div>
+      <div class="body"><span class="tag" data-id="Sertifikat Kompetensi" data-en="Competency Certificate">Sertifikat Kompetensi</span>
+        <h3 data-id="Microsoft Office" data-en="Microsoft Office">Microsoft Office</h3>
+        <p>Microsoft Word, Microsoft Excel, <span data-id="dan" data-en="and">dan</span> Microsoft PowerPoint</p></div>
+    </article>
+     <article class="cert">
+      <div class="thumb fit"><img src="assets/sertif-hardware.png" alt="Sertifikat"></div>
+      <div class="body"><span class="tag" data-id="Sertifikat Kompetensi" data-en="Competency Certificate">Sertifikat Kompetensi</span>
+        <h3 data-id="Perangkat Keras Komputer" data-en="Computer Hardware"></h3>
+        <p data-id="Merakit komputer, Networking, dan Troubleshooting Komputer" data-en="Computer Assembly, Networking, and Computer Troubleshooting">Merakit komputer, Networking, dan Troubleshooting Komputer</p></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- =================== 5. RESUME ===================
+     Pastikan 2 file PDF ini ada di folder yang sama dengan index.html
+     dan namanya persis sama. -->
+<section id="resume"><div class="wrap">
+  <h2 data-id="CV & Resume" data-en="CV & Resume">CV & Resume</h2>
+  <p class="sub" data-id="Pilih versi bahasa yang kamu butuhkan." data-en="Choose the language version you need.">Pilih versi bahasa yang kamu butuhkan.</p>
+  <div class="cv-grid">
+    <div class="card"><h3>CV Ahmad Suud Huzaemi</h3><p class="sub" style="margin-bottom:12px" data-id="Versi lengkap dengan profil, proyek, pengalaman, dan sertifikat." data-en="Full version with profile, projects, experience, and certificates.">Versi lengkap dengan profil, proyek, pengalaman, dan sertifikat.</p>
+      <a class="btn btn-fill btn-sm" href="CV-Ahmad Suud.H.pdf" target="_blank" data-id="Lihat CV" data-en="View CV">Lihat CV</a>
+      <a class="btn btn-line btn-sm" href="CV-Ahmad Suud.H.pdf" download data-id="Unduh PDF" data-en="Download PDF">Unduh PDF</a></div>
+    <div class="card"><h3>Resume English</h3><p class="sub" style="margin-bottom:12px" data-id="Versi ringkas berbahasa Inggris untuk rekruter internasional." data-en="Concise English version for international recruiters.">Versi ringkas berbahasa Inggris untuk rekruter internasional.</p>
+      <a class="btn btn-fill btn-sm" href="Resume-Ahmad Suud.H.pdf" target="_blank" data-id="Lihat Resume" data-en="View Resume">Lihat Resume</a>
+      <a class="btn btn-line btn-sm" href="Resume-Ahmad Suud.H.pdf" download data-id="Unduh PDF" data-en="Download PDF">Unduh PDF</a></div>
+  </div>
+</div></section>
+
+<!-- =================== 6. CONTACT ===================
+     Email & WhatsApp sudah diambil dari CV. LinkedIn & GitHub: ganti ISI_LINK_... -->
+<section id="contact"><div class="wrap">
+  <h2 data-id="Hubungi Saya" data-en="Get in Touch">Hubungi Saya</h2>
+  <p class="sub" data-id="Terbuka untuk magang, proyek, dan diskusi seputar analisis sistem." data-en="Open to internships, projects, and conversations about system analysis.">Terbuka untuk magang, proyek, dan diskusi seputar analisis sistem.</p>
+  <div class="contact-grid">
+    <div class="links">
+      <a href="mailto:ezahuzaemi877@gmail.com">✉ ezahuzaemi877@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ahmad-suud-huzaemi" target="_blank" rel="noopener">in LinkedIn</a>
+      
+    </div>
+  </div>
+</div></section>
+
+<footer>© 2026 Ahmad Suud Huzaemi · <a href="#home" data-id="Kembali ke atas ↑" data-en="Back to top ↑">Kembali ke atas ↑</a></footer>
+
+<!-- LIGHTBOX: gambar proyek/sertifikat diperbesar di sini (diatur di script.js bagian F). Klik di mana saja untuk menutup -->
+<div id="modal" role="dialog" aria-modal="true">
+  <button id="mclose" aria-label="Tutup">×</button>
+  <img id="mimg" alt="">
+</div>
+
+<!-- JavaScript (fungsi interaktif) ada di file js/script.js -->
+<script src="js/script.js"></script>
+</body>
+</html>
